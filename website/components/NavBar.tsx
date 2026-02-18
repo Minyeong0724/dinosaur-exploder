@@ -14,6 +14,7 @@ export default function NavBar({ lang, dict }: { lang: string; dict: any }) {
     { href: "/how-game-works", label: dict.NavBar.howGameWorks },
     { href: "/credits", label: dict.NavBar.credits },
     { href: "/contact", label: dict.NavBar.contact },
+    { href: "/reviews", label: dict.NavBar.reviews }
   ];
   const buttonStyle = "px-4 py-2 whitespace-nowrap rounded border font-semibold font-mono transition-all duration-150 text-center flex items-center gap-2 text-sm";
 
@@ -57,6 +58,7 @@ export default function NavBar({ lang, dict }: { lang: string; dict: any }) {
 
           {/* External links */}
           <div className={`hidden xl:flex  xs:flex-row gap-2 justify-center`}>
+
             <a
               href="https://github.com/jvondermarck/dinosaur-exploder"
               target="_blank"
@@ -67,6 +69,7 @@ export default function NavBar({ lang, dict }: { lang: string; dict: any }) {
               Github
             </a>
 
+            
             <a
               href="https://github.com/jvondermarck/dinosaur-exploder/stargazers"
               target="_blank"
@@ -102,6 +105,7 @@ export default function NavBar({ lang, dict }: { lang: string; dict: any }) {
               </svg>
               Sponsor
             </a>
+
           </div>
 
           {/* Small Screen / Mobile Toggle Button */}
